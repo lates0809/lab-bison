@@ -72,12 +72,14 @@ jobs:
       - name: "E2. Imprime numero correctamente"
         id: e2_numero
         continue-on-error: true
-        run: cd ejercicio2 && echo '42' | ./calc2 | grep -q 'Numero: 42'
+        run: |
+          cd ejercicio2 && echo '42' | ./calc2 | grep -q 'Numero: 42'
 
       - name: "E2. Imprime identificador correctamente"
         id: e2_ident
         continue-on-error: true
-        run: cd ejercicio2 && echo 'hola' | ./calc2 | grep -q 'Identificador: hola'
+        run: |
+          cd ejercicio2 && echo 'hola' | ./calc2 | grep -q 'Identificador: hola'
 
       # ── Ejercicio 3: precedencia y asociatividad ─────────────────────
 
