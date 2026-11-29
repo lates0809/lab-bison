@@ -1,6 +1,6 @@
 # Laboratorio: Introducción a Bison
 
-**Nombre:** ___________________________
+**Nombre:** Ignacio Gabriel Robles Romero Frigo
 
 ## Objetivo
 
